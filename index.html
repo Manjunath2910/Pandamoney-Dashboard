@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PandaMoney Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f7fa;
+padding:25px;
+color:#111827;
+}
+
+/* HEADER */
+
+.header{
+background:#ffffff;
+padding:25px;
+border-radius:16px;
+
+text-align:center;
+
+margin-bottom:35px;
+
+box-shadow:
+0 4px 20px rgba(0,0,0,.08);
+}
+
+.header h1{
+font-size:36px;
+font-weight:700;
+color:#111827;
+margin-bottom:8px;
+}
+
+.header p{
+color:#6b7280;
+font-size:15px;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+font-size:24px;
+font-weight:600;
+color:#111827;
+
+margin:30px 0 20px;
+
+padding-bottom:10px;
+
+border-bottom:2px solid #e5e7eb;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+/* CARD */
+
+.card{
+background:#ffffff;
+
+border-radius:16px;
+
+overflow:hidden;
+
+box-shadow:
+0 4px 15px rgba(0,0,0,.08);
+
+transition:.3s ease;
+}
+
+.card:hover{
+transform:translateY(-5px);
+
+box-shadow:
+0 8px 25px rgba(0,0,0,.12);
+}
+
+/* POSTS */
+
+.post-wrapper{
+height:380px;
+width:380px;
+overflow:hidden;
+margin:0 auto;
+
+}
+
+.post-frame{
+width:1080px;
+height:1080px;
+border:none;
+
+transform:scale(.35);
+transform-origin:top left;
+
+display:block;
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:992px){
+
+.grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+padding:15px;
+}
+
+.header h1{
+font-size:28px;
+}
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.post-wrapper{
+height:380px;
+}
+
+.story-wrapper{
+height:220px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<div class="header">
+<h1>PandaMoney Dashboard</h1>
+<p></p>
+</div>
+
+<!-- POSTS -->
+
+<h2 class="section-title">
+Instagram Post
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="post-wrapper">
+<iframe
+class="post-frame"
+src="post/market-update/index.html">
+</iframe>
+</div>
+</div>
+
+<div class="card">
+<div class="post-wrapper">
+<iframe
+class="post-frame"
+src="post/pandamoney/index.html">
+</iframe>
+</div>
+</div>
+
+<div class="card">
+<div class="post-wrapper">
+<iframe
+class="post-frame"
+src="post/market-price/index.html">
+</iframe>
+</div>
+</div>
+
+</div>
+
+<!-- STORIES -->
+
+<h2 class="section-title">
+ Instagram Story 
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="post-wrapper">
+<iframe
+class="post-frame"
+src="story/market-update-story/index.html"></iframe>
+</iframe>
+</div>
+</div>
+
+<div class="card">
+<div class="post-wrapper">
+<iframe
+class="post-frame"
+src="story/pandamoney-story/index.html"></iframe>
+</iframe>
+</div>
+</div>
+
+<div class="card">
+<div class="post-wrapper">
+<iframe
+class="post-frame"
+src="story/market-price-story/index.html"></iframe>
+</iframe>
+</div>
+</div>
+
+</div>
+
+
+
+</div>
+
+</body>
+</html>

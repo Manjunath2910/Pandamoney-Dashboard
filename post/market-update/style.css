@@ -1,0 +1,506 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+margin:0;
+padding:0;
+background:#000;
+overflow-x:hidden;
+
+/* IMPORTANT */
+width:100vw;
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:flex-start;
+}
+
+.card{
+
+ width:min(100vw,1080px);
+    aspect-ratio:1/1;
+    height:auto;
+
+margin:auto;
+
+position:relative;
+overflow:hidden;
+padding:40px;
+border-radius:0px;
+
+/* NEW PANDA MONEY THEME */
+background:
+linear-gradient(
+135deg,
+rgba(0,20,18,0.96) 0%,
+rgba(0,35,30,0.94) 35%,
+rgba(0,18,15,0.97) 70%,
+rgba(0,0,0,0.98) 100%
+),
+
+radial-gradient(
+circle at top left,
+rgba(0,255,170,0.10),
+transparent 35%
+),
+
+radial-gradient(
+circle at bottom right,
+rgba(255,215,0,0.08),
+transparent 30%
+);
+
+background-color:#02110f;
+
+text-align:center;
+color:white;
+
+box-shadow:
+0 0 60px rgba(0,255,170,.08),
+inset 0 0 40px rgba(255,255,255,.02);
+
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+
+
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+
+color:#fff;
+
+box-sizing:border-box;
+
+/* VERY IMPORTANT */
+transform:none !important;
+
+
+}
+.card::after{
+content:"";
+
+position:absolute;
+inset:0;
+
+background-image:
+linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+
+background-size:80px 80px;
+
+pointer-events:none;
+
+opacity:.35;
+}
+.coin{
+position:absolute;
+width:120px;
+height:120px;
+border-radius:50%;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:65px;
+font-weight:bold;
+color:white;
+
+background:
+radial-gradient(
+circle at 35% 30%,
+#d9c36b 0%,
+#c8ad4f 35%,
+#b8973d 65%,
+#8e6d22 100%
+);
+
+border:4px solid #f3e7a2;
+
+z-index:10;
+overflow:hidden;
+
+transform:none !important;
+filter:none !important;
+box-shadow:none !important;
+}
+
+/* gold shine */
+.coin::before{
+content:"";
+position:absolute;
+top:12px;
+left:18px;
+width:35px;
+height:35px;
+border-radius:50%;
+
+background:rgba(255,255,255,.22);
+}
+
+.coin span{
+position:relative;
+z-index:2;
+}
+.euro{
+top:90px;
+left:60px;
+}
+
+.rupee{
+top:90px;
+right:60px;
+}
+
+.dollar{
+top:320px;
+right:55px;
+
+width:90px;
+height:90px;
+
+font-size:44px;
+
+box-shadow:
+0 0 20px rgba(255,215,0,.65),
+0 0 35px rgba(255,215,0,.25),
+inset 0 3px 8px rgba(255,255,255,.35),
+inset 0 -5px 10px rgba(0,0,0,.45);
+}
+
+.logo{
+display:flex;
+justify-content:center;
+align-items:center;
+
+margin-top:15px;
+margin-bottom:20px;
+}
+
+.logo img{
+width:240px;
+height:auto;
+
+object-fit:contain;
+
+filter:
+drop-shadow(0 0 18px rgba(0,255,179,.35));
+}
+
+h1{
+background:linear-gradient(
+90deg,
+#d6b36a,
+#fff4c7,
+#d6b36a
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+h1 span{
+display:block;
+color:gold;
+text-shadow:0 0 20px gold;
+}
+
+.line{
+height:3px;
+width:75%;
+
+
+background:linear-gradient(
+90deg,
+transparent,
+#00ffb3,
+#ffffff,
+#00ffb3,
+transparent
+);
+
+margin:-60px auto 20px auto;
+
+box-shadow:0 0 18px rgba(0,255,179,.45);
+
+border-radius:10px;
+}
+
+.headline{
+font-size:50px;
+line-height:1.5;
+color:#ddd;
+margin-top:-35px;
+}
+
+.headline span{
+color:gold;
+font-size:50px;
+font-weight:bold;
+}
+
+.rates{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:85px;
+}
+
+.box{
+width:290px;
+padding:35px;
+border-radius:20px;
+border:2px solid gold;
+
+background:#000000;
+
+box-shadow:
+0 0 25px rgba(255,215,0,.18),
+inset 0 0 15px rgba(255,255,255,.03);
+
+transition:.3s ease;
+}
+.box h3{
+font-size:25px;
+color:gold;
+margin-bottom:18px;
+}
+
+.box span{
+font-size:53px;
+font-weight:bold;
+}
+
+.center-circle{
+width:140px;
+height:140px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:55px;
+color:black;
+font-weight:bold;
+box-shadow:0 0 30px rgb(113, 110, 95);
+}
+
+.status{
+    margin:45px auto 0;
+
+    padding:18px 32px;
+
+    font-size:28px;
+    font-weight:bold;
+
+    border-radius:18px;
+
+    background:#fff;
+    color:#000;
+
+    border:2px solid #e5e5e5;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:16px;
+
+    width:fit-content;
+
+    position:relative;
+
+    left:0;
+    transform:none;
+}
+
+.footer{
+margin-top:38px;
+font-size:18px;
+letter-spacing:4px;
+color:#aaa;
+}
+
+.card::before{
+content:"";
+
+position:absolute;
+inset:0;
+
+background:
+linear-gradient(
+120deg,
+transparent 0%,
+rgba(255,255,255,.03) 45%,
+transparent 100%
+);
+
+pointer-events:none;
+}
+
+
+
+
+.market-title h1{
+
+font-size:75px;
+font-weight:900;
+letter-spacing:2.5px;
+line-height:1;
+
+
+background:none !important;
+color:#d6b36a !important;
+
+text-shadow:
+0 2px 0 rgba(255,255,255,.25),
+0 0 10px rgba(255,215,0,.20),
+0 0 20px rgba(255,215,0,.10);
+
+filter:none !important;
+opacity:1;
+
+-webkit-text-fill-color:#d6b36a !important;
+-webkit-background-clip:unset !important;
+
+transform:translateZ(0);
+backface-visibility:hidden;
+-webkit-font-smoothing:antialiased;
+
+margin-top:60px;
+margin-bottom:50px;
+}
+
+
+
+.market-line::before,
+.market-line::after{
+content:"";
+
+position:absolute;
+top:30%;
+
+width:18px;
+height:18px;
+
+border-radius:50%;
+
+background:gold;
+
+transform:translateY(-50%);
+
+box-shadow:
+0 0 15px gold;
+}
+
+.market-line::before{
+display :none;
+}
+
+.market-line::after{
+display :none;
+}
+
+.download-btn{
+
+position:fixed;
+
+/* adjust these values */
+left:920px;
+top:95%;
+
+transform:translateY(-50%);
+
+background:#0f3024;
+border:1px solid rgba(102,204,132,.3);
+
+color:#66cc84;
+
+font-family:'Plus Jakarta Sans',sans-serif;
+font-size:22px;
+font-weight:600;
+
+padding:7px 14px;
+border-radius:50px;
+
+cursor:pointer;
+
+display:flex;
+align-items:center;
+gap:8px;
+
+z-index:99999;
+
+box-shadow:
+0 6px 18px rgba(0,0,0,.45),
+inset 0 1px 1px rgba(255,255,255,.08);
+}
+.download-btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:
+0 10px 22px rgba(0,0,0,.55);
+
+}
+
+.download-btn:active{
+transform:scale(.96);
+}
+
+.download-btn span{
+    font-size: 20px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    body{
+        overflow-x:hidden;
+        display:flex;
+        justify-content:center;
+        align-items:flex-start;
+    }
+
+    .card{
+        width:1080px !important;
+        height:1080px !important;
+
+        transform:scale(0.32);
+        transform-origin:top center;
+
+        margin:0 auto;
+
+        /* Adjust this value if needed */
+        margin-bottom:-700px;
+    }
+
+    .download-btn{
+        position:fixed;
+        bottom:20px;
+        left:50%;
+        transform:translateX(-50%);
+    }
+}
+
+.strengthened{
+color:#00c853;
+font-weight:bold;
+}
+
+.weakened{
+color:#ff1744;
+font-weight:bold;
+}
+
